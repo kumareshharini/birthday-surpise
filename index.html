@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Magic for Kirthika 💗</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <span class="balloon b1">🎈</span><span class="balloon b2">🎈</span>
+  <span class="balloon b3">🎈</span><span class="balloon b4">🎈</span>
+  <span class="floaty f1">💗</span><span class="floaty f2">✨</span><span class="floaty f3">🌸</span>
+  <span class="floaty f4">⭐</span><span class="floaty f5">💕</span>
+</div>
+<button class="music" id="musicBtn" type="button">♫ Music: OFF</button>
+<main>
+<section class="welcome panel" id="welcome">
+  <div class="eyebrow">A tiny surprise made with love ✨</div>
+  <div class="mascot bounce">🐰</div>
+  <h1>Hey Kirthika! <span>💗</span></h1>
+  <p class="lead">I have a surprise for you...</p>
+  <h2>Do you want to see it? 🥺</h2>
+  <div class="actions"><button class="yes" id="yesBtn">Yes, show me! 💕</button><button class="no" id="noBtn">No 🙈</button></div>
+  <p class="tiny" id="noMessage">Psst... there may be cake involved. 🎂</p>
+</section>
+
+<div id="birthday" class="hidden">
+  <section class="hero panel">
+    <div class="sparkle">✦ ✧ ✦ ✧ ✦</div>
+    <div class="mascot hero-mascot">🧸🎀</div>
+    <p class="eyebrow">Today is all about you</p>
+    <h1>Happy Birthday,<br><span>Kirthika!</span> 🎂</h1>
+    <p class="lead">May your day sparkle as much as you do.</p>
+    <button class="pink" id="surpriseBtn">Tap for a surprise ✨</button>
+    <p id="surpriseText" class="surprise-text"></p>
+  </section>
+
+  <section class="two-col">
+    <article class="panel cake-card">
+      <div class="section-tag">Make a wish</div><h2>A wish just for you 🕯️</h2>
+      <div class="cake" id="cake" role="button" tabindex="0" aria-label="Tap the candle">🧁<span class="flame" id="flame">🔥</span></div>
+      <p id="wishText">Tap the candle to make your wish!</p>
+      <button class="pink" id="wishBtn">Make a wish ⭐</button>
+    </article>
+    <article class="panel letter">
+      <div class="section-tag">A little letter</div><h2>For my dear Kirthika 💌</h2>
+      <p>Some people make ordinary days feel special. You are one of those people. Thank you for the laughs, the memories, and all the little moments that mean so much.</p>
+      <p>I hope this year brings you happiness, courage, beautiful surprises and everything your heart is wishing for.</p>
+      <p class="sign">Lots of love,<br><b>Harini 💗</b></p>
+      <button class="soft" id="letterBtn">Open one more note 💌</button>
+      <p id="letterExtra" class="hidden note">You deserve all the good things coming your way. Never forget how special you are! 🌷</p>
+    </article>
+  </section>
+
+  <section class="panel memories">
+    <div class="section-tag">Little moments, big memories</div><h2>Our Memories 📸</h2>
+    <p>Add your favourite photos to these memory frames.</p>
+    <div class="photo-grid">
+      <label class="photo-frame"><input type="file" accept="image/*"><span>📷<small>Add a memory</small></span></label>
+      <label class="photo-frame"><input type="file" accept="image/*"><span>🌸<small>Add a memory</small></span></label>
+      <label class="photo-frame"><input type="file" accept="image/*"><span>💞<small>Add a memory</small></span></label>
+    </div>
+    <p class="tiny">Photos selected here are previewed in this browser session. For permanent sharing, place photos in the photos folder and update the page.</p>
+  </section>
+
+  <section class="panel quiz">
+    <div class="section-tag">Bestie time</div><h2>How well do you know me? 😋</h2>
+    <p id="question">Which colour makes me think of birthday magic?</p>
+    <div class="answers">
+      <button class="answer">Pink 💗</button><button class="answer">Purple 💜</button><button class="answer">Blue 💙</button>
+    </div><p id="quizFeedback" aria-live="polite"></p>
+  </section>
+
+  <section class="panel gifts">
+    <div class="section-tag">A little mystery</div><h2>Choose your gift 🎁</h2>
+    <p>One of these boxes has a tiny message waiting for you.</p>
+    <div class="gift-row">
+      <button class="gift" data-gift="You are one of my favourite people. Keep shining! 💖">🎁</button>
+      <button class="gift" data-gift="Sending you a pocketful of happiness and hugs! 🧸">🎀</button>
+      <button class="gift" data-gift="Your next year is going to be full of lovely surprises! 🌟">💝</button>
+    </div><p id="giftMessage" class="gift-message"></p>
+  </section>
+
+  <section class="panel fun">
+    <div class="section-tag">Tiny fun zone</div><h2>Let's play a little! 🎮</h2>
+    <div class="game-grid">
+      <button id="balloonGame">🎈 Pop a balloon<br><small>Tap to pop!</small></button>
+      <button id="emojiGame">😎 Emoji surprise<br><small>Reveal a happy face!</small></button>
+      <button id="dollGame">🧸 Say hello<br><small>Meet your tiny buddy!</small></button>
+    </div><p id="gameMessage" aria-live="polite"></p>
+  </section>
+
+  <section class="final panel">
+    <div class="mascot final-mascot">🐻‍❄️💗🐰</div>
+    <div class="sparkle">✦ ✧ ✦ ✧ ✦</div>
+    <h1>Thank you for being you,<br>Kirthika! 💕</h1>
+    <p>Keep smiling, keep dreaming, and keep being wonderfully you.</p>
+    <div class="ribbon">Happy Birthday! 🎂</div>
+    <p class="sign">With love, Harini ♡</p>
+    <button class="pink" id="finalConfetti">One last celebration! 🎉</button>
+  </section>
+</div>
+</main>
+<div id="toast" class="toast" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
